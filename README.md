@@ -11,7 +11,7 @@
 | Pergunta | Comando |
 |---|---|
 | O computador está conectado? | [ping](ping.md) |
-| Qual é meu IP? | ipconfig *(em breve)* |
+| Qual é meu IP? | [ipconfig](ipconfig.md) |
 | O site existe / DNS está ok? | nslookup *(em breve)* |
 
 Vou atualizando aos poucos, conforme estudo e pratico.
