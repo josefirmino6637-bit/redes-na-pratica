@@ -13,6 +13,7 @@
 | O computador está conectado? | [ping](ping.md) |
 | Qual é meu IP? | [ipconfig](ipconfig.md) |
 | O site existe / DNS está ok? | [nslookup](nslookup.md) |
+| Onde a conexão trava no caminho? | [tracert](tracert.md) |
 
 Vou atualizando aos poucos, conforme estudo e pratico.
 
